@@ -1,0 +1,190 @@
+*{
+    margin:0;
+    padding:0;
+    background-color: aliceblue;
+    background-size: cover;
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+h1{
+    color: rgb(26, 4, 4);
+    font-size: 60px;
+}
+#Encanto{
+    width: 350px;
+    height: 380px;
+    margin: 30px;
+    border-radius: 40px;
+     box-shadow: 0px 0px 10px 2px grey;
+     transform: 3s;
+     cursor: pointer;
+     transition: .3s;
+      flex-wrap: wrap;
+}
+#cartoon:hover{
+   transform: translateY(-3px);
+
+}
+
+#Stitch{
+    width: 350px;
+    height:380px;
+    margin: 30px;
+     border-radius: 40px;
+      box-shadow: 0px 0px 10px 2px grey;
+}
+#Bears{
+     width: 350px;
+    height:380px;
+    margin:30;
+    margin-top: 30px;
+    margin-left: 30px;
+     border-radius: 40px;
+      box-shadow: 0px 0px 10px 2px grey;
+}
+#names{
+    display: flex;
+    color:black;
+    font-size: 30px;
+    gap: 350px;
+    margin: 30px;
+    
+    
+    
+}
+a {
+       text-decoration: none;
+    color: black;
+     font-weight: 600;
+     text-align: center;
+}
+#names a{
+    text-decoration: none;
+    color: black;
+     font-weight: 600;
+     text-align: center;
+     
+
+}
+#Family{
+    display: flex;
+}
+ #Friends {
+    display: flex;
+}
+#Friends img{
+    display: flex;
+
+     width: 350px;
+    height: 380px;
+    margin: 30px;
+     border-radius: 40px;
+      box-shadow: 0px 0px 10px 2px grey;
+      justify-content: center;
+      gap: 30px;
+      
+}
+
+#names2{
+    display: flex;
+    color:black;
+    font-size: 30px;
+    gap: 250px;
+    margin: 30px;
+}
+#Comedy{
+    display: flex;
+}
+#sponge{
+     width: 350px;
+    height: 380px;
+    margin: 30px;
+     border-radius: 40px;
+      box-shadow: 0px 0px 10px 2px grey;
+}
+#tom{
+     width: 350px;
+    height: 380px;
+    margin: 30px;
+     border-radius: 40px;
+      box-shadow: 0px 0px 10px 2px grey;
+}
+#gumball{
+     width: 350px;
+    height: 380px;
+    margin: 30px;
+     border-radius: 40px;
+      box-shadow: 0px 0px 10px 2px grey;
+}
+#names3{
+     display: flex;
+    color:black;
+    font-size: 30px;
+    gap: 180px;
+    margin: 30px;
+    
+}
+#superheroes{
+    display: flex;
+}
+#ben10{
+    width: 350px;
+    height: 380px;
+    margin: 30px;
+     border-radius: 40px;
+      box-shadow: 0px 0px 10px 2px grey;
+
+}
+#spiderman{
+    width: 350px;
+    height: 380px;
+    margin: 30px;
+     border-radius: 40px;
+      box-shadow: 0px 0px 10px 2px grey;
+
+}
+#batman{
+    width: 350px;
+    height: 380px;
+    margin: 30px;
+ border-radius: 40px;
+  box-shadow: 0px 0px 10px 2px grey;
+}
+#names4{
+     display: flex;
+    color:black;
+    font-size: 30px;
+    gap: 360px;
+    margin: 30px;
+
+}
+#Mystery{
+    display: flex;
+}
+#scoobydoo{
+     width: 350px;
+    height: 380px;
+    margin: 30px;
+     border-radius: 40px;
+      box-shadow: 0px 0px 10px 2px grey;
+}
+#conan{
+    width: 350px;
+    height: 380px;
+    margin: 30px;
+     border-radius: 40px;
+      box-shadow: 0px 0px 10px 2px grey;
+}
+#zootopia{
+    width: 350px;
+    height: 380px;
+    margin: 30px;
+     border-radius: 40px;
+      box-shadow: 0px 0px 10px 2px grey;
+}
+#names5{
+     display: flex;
+    color:black;
+    font-size: 30px;
+    gap: 310px;
+    margin: 30px;
+}

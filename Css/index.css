@@ -1,0 +1,228 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: #f0f4f8;
+            color: #333;
+        }
+
+        nav {
+            background-color: #1e1f28;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px 5%;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo h1 {
+            color: #ffca28;
+            font-size: 24px;
+        }
+
+        .links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .links a {
+            text-decoration: none;
+            color: #e0e0e0;
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+
+        .links a:hover {
+            color: #ffca28;
+        }
+
+        .search {
+            display: flex;
+            gap: 8px;
+        }
+
+        .search input[type="text"] {
+            padding: 8px 12px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            outline: none;
+            width: 180px;
+        }
+
+        .search input[type="button"] {
+            padding: 8px 15px;
+            border: none;
+            border-radius: 5px;
+            background: #ff7043;
+            color: white;
+            cursor: pointer;
+        }
+
+        .register button {
+            padding: 8px 15px;
+            border: none;
+            border-radius: 5px;
+            background: #42a5f5;
+            color: white;
+            margin-left: 8px;
+            cursor: pointer;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, #ffe082, #ffcc80);
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        header h2 {
+            font-size: 36px;
+            color: #1e1f28;
+            margin-bottom: 15px;
+        }
+
+        header p {
+            font-size: 18px;
+            color: #4e4e50;
+            max-width: 600px;
+            margin-bottom: 25px;
+        }
+
+        .cta-button {
+            padding: 12px 30px;
+            background: #ff7043;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            font-size: 16px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        section {
+            padding: 50px 5%;
+            text-align: center;
+        }
+
+        h3 {
+            color: #1e1f28;
+            font-size: 28px;
+            margin-bottom: 30px;
+        }
+
+        .cartoon-list {
+            display: flex;
+            gap: 25px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .cartoon {
+            background: white;
+            width: 250px;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .cartoon:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .cartoon img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 12px;
+        }
+
+        .cartoon h4 {
+            margin: 10px 0 6px;
+            font-size: 18px;
+            color: #1e1f28;
+        }
+
+        .cartoon p {
+            color: #555;
+            font-size: 13px;
+            line-height: 1.4;
+            margin-bottom: 10px;
+            height: 55px;
+            overflow: hidden;
+        }
+
+        .cartoon .rating {
+            color: #ffca28;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        .cartoon .year {
+            color: #777;
+            font-size: 13px;
+            background: #f5f5f5;
+            padding: 3px 8px;
+            border-radius: 15px;
+        }
+
+        .json-section {
+            background-color: #e8f5e9;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 30px;
+            color: #555;
+        }
+
+        .error {
+            text-align: center;
+            padding: 30px;
+            color: #ef5350;
+            background: #ffebee;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        footer {
+            background: #1e1f28;
+            color: #e0e0e0;
+            text-align: center;
+            padding: 25px 0;
+            margin-top: 40px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-bottom: 15px;
+        }
+
+        .social-icons a {
+            color: #e0e0e0;
+            font-size: 18px;
+        }
+
+        .copyright {
+            font-size: 13px;
+        }
+

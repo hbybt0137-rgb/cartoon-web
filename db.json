@@ -1,0 +1,70 @@
+{
+  "cartoons": [
+    {
+      "title": "Toy Story",
+      "description": "A cowboy doll is profoundly threatened and jealous when a new spaceman figure supplantؤs him as top toy in a boy's room.",
+      "genre": "1995",
+      "rating": 4.7,
+      "image": "https://lumiere-a.akamaihd.net/v1/images/p_toystory_19639_424d94a0.jpeg",
+      "id": "2"
+    },
+    {
+      "id": "3",
+      "title": "Frozen",
+      "description": "Frozen is a Disney movie about two sisters, Anna and Elsa, and the power of love.",
+      "image": "https://i.pinimg.com/originals/17/98/89/179889c151120b54186edcdb7214124e.jpg",
+      "rating": "4.3",
+      "genre": "2013",
+      "category": "Adventure"
+    },
+    {
+      "title": "Finding Nemo",
+      "description": "Finding Nemo tells the story of Marlin, a clownfish who crosses the ocean to rescue his son Nemo.",
+      "genre": "2007",
+      "rating": 4.5,
+      "image": "https://img.youm7.com/ArticleImgs/2019/10/29/339675-%D9%86%D9%8A%D9%85%D9%88-%D9%88%D9%88%D8%A7%D9%84%D8%AF%D9%87.jpg",
+      "id": "4"
+    },
+    {
+      "id": "6",
+      "title": "Moana",
+      "description": "Moana, daughter of chief Tui, embarks on a journey to return the heart of goddess Te Fitti from Maui, a demigod.",
+      "image": "https://pm1.aminoapps.com/8619/d6a8f95381a15e738cadabc09be835ce99190a0dr1-750-750v2_uhq.jpg",
+      "rating": "4.4",
+      "genre": "2016",
+      "category": "Adventure"
+    },
+    {
+      "id": "454d",
+      "title": "coco",
+      "description": "Coco is a colorful animated movie by Pixar about a young boy named Miguel who dreams of becoming a musician. Even though his family forbids music, Miguel follows his passion and accidentally enters the Land of the Dead. There, he meets his ancestors and discovers the importance of family, memory, and following your dreams.",
+      "genre": "2017",
+      "rating": 5,
+      "image": "https://tse2.mm.bing.net/th/id/OIP.rege78HSBWeA9pX3cIOglAAAAA?rs=1&pid=ImgDetMain&o=7&rm=3"
+    },
+    {
+      "id": "9427",
+      "title": "bolt",
+      "description": "Bolt is an animated movie by Disney about a dog who thinks he has superpowers because he stars in a TV show. When he accidentally gets lost in the real world, Bolt discovers that his powers aren’t real. With the help of a cat named Mittens and a hamster named Rhino, he learns about friendship, courage, and what it really means to be a hero.",
+      "genre": "2004",
+      "rating": 4,
+      "image": "https://tse4.mm.bing.net/th/id/OIP.YP3s7f-wHX5gfNRB689yCwHaEK?rs=1&pid=ImgDetMain&o=7&rm=3"
+    },
+    {
+      "id": "9cc5",
+      "title": "The lion king",
+      "description": "The Lion King is a Disney animated movie about a young lion named Simba who is destined to be king. After his father Mufasa dies, Simba runs away, feeling guilty. With the help of friends like Timon and Pumbaa, he learns courage and responsibility. In the end, Simba returns to face his past and take his rightful place as king of the Pride Lands.",
+      "genre": "2008",
+      "rating": 3.9,
+      "image": "https://th.bing.com/th/id/R.ff60073e7ffe20de2cab1cde7945d546?rik=RlQsIDOZbrctvQ&riu=http%3a%2f%2f4.bp.blogspot.com%2f-wM9NDHADV8o%2fT1WdRzvn_lI%2fAAAAAAAAADE%2fxxV1WfcVQXM%2fs1600%2fThe%2bLion%2bKing-%2bwallpaper.jpg&ehk=wenVQBywHO%2bl%2bKyewHFgNiLknDSrUFVa5UHnRKSq%2feE%3d&risl=&pid=ImgRaw&r=0"
+    },
+    {
+      "id": "bbc8",
+      "title": "Beaty and the beast",
+      "description": "Beauty and the Beast is a Disney animated movie about a kind young woman named Belle who loves books and dreams of adventure. She ends up living in a magical castle with the Beast, a prince cursed to look like a monster. Over time, Belle sees his true heart, and their friendship grows into love. Her love breaks the curse, turning the Beast back into a prince and restoring the castle.",
+      "genre": "1999",
+      "rating": 4.2,
+      "image": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/30/1240030-i-8c996fc97cbf"
+    }
+  ]
+}
